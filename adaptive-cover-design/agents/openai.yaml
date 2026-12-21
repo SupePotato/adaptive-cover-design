@@ -1,0 +1,4 @@
+interface:
+  display_name: "自适应人像封面设计"
+  short_description: "用本次提供的人像与标题设计紫色或绿金贴纸拼贴、红白黑极简大字封面"
+  default_prompt: "使用 $adaptive-cover-design，用我上传的照片和标题，按内容选择构图，直接做一张竖版封面。"
